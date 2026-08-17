@@ -1,0 +1,166 @@
+body {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-fog);
+  color: var(--color-ink);
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-6);
+  padding: var(--sp-4) var(--sp-8);
+  background: var(--color-paper);
+  border-bottom: 1px solid var(--color-mist);
+  flex-shrink: 0;
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+}
+
+.header-left {
+  flex-shrink: 0;
+}
+
+.header-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  min-width: 0;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  flex-shrink: 0;
+}
+
+.search-box {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+}
+
+.search-box svg {
+  position: absolute;
+  left: var(--sp-3);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  color: var(--color-ash);
+  pointer-events: none;
+}
+
+.search-box input {
+  width: 100%;
+  padding: var(--sp-2) var(--sp-3) var(--sp-2) 38px;
+  background: var(--color-fog);
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  transition: border-color var(--t-fast), background var(--t-fast);
+}
+
+.search-box input::placeholder {
+  color: var(--color-ash);
+}
+
+.search-box input:focus {
+  background: var(--color-paper);
+  border-color: var(--color-pine);
+}
+
+.stats-bar {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr) 1.4fr;
+  gap: var(--sp-4);
+  padding: var(--sp-5) var(--sp-8);
+  flex-shrink: 0;
+}
+
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: 0 var(--sp-8) var(--sp-5);
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+
+.board {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-5);
+  padding: 0 var(--sp-8) var(--sp-8);
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: transparent;
+}
+
+.column-header {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding-bottom: var(--sp-3);
+  border-bottom: 2px solid var(--color-ink);
+  flex-shrink: 0;
+}
+
+.column-icon {
+  display: flex;
+  color: var(--color-slate);
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+.column-title {
+  font-family: var(--font-display);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.column-count {
+  font-family: var(--font-display);
+  color: var(--color-slate);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  background: var(--color-mist);
+  padding: 1px var(--sp-2);
+  border-radius: var(--radius-sm);
+  min-width: 20px;
+  text-align: center;
+}
+
+.column-add {
+  margin-left: auto;
+}
+
+.column-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--sp-3) 2px var(--sp-4) 2px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.app-footer {
+  text-align: center;
+  padding: var(--sp-4);
+  font-family: var(--font-body);
+  font-size: var(--fs-xs);
+  color: var(--color-ash);
+  flex-shrink: 0;
+}
